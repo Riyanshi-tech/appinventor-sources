@@ -991,6 +991,7 @@
 	"Blockly.Msg.CLEAR_DO_IT_ERROR": "Clear Error",
 	"Blockly.Msg.CAN_NOT_DO_IT": "Cannot Do it",
 	"Blockly.Msg.CONNECT_TO_DO_IT": "You must be connected to the companion or emulator to use 'Do It'",
+	"Blockly.Msg.TIME_ADD": "Add",
 	"Blockly.Msg.TIME_YEARS": "Years",
 	"Blockly.Msg.TIME_MONTHS": "Months",
 	"Blockly.Msg.TIME_WEEKS": "Weeks",
